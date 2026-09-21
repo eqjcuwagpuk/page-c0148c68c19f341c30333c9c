@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "348d4af7d7f940c33cf51bdc",
+  "owner": "eqjcuwagpuk",
+  "repo": "page-c0148c68c19f341c30333c9c",
+  "title": "优速通(U_Speed)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c0148c68c19f341c30333c9c",
+      "a": "优速通(U_Speed)",
+      "b": "稳定全球clash加速器",
+      "entity": "优速通(U_Speed)",
+      "brand": "优速通(U_Speed)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "be0ac251642e31b20bfb82bebb87f90d0da599ff4b118551e051bad2748e110c",
+      "content": {
+        "primary_entity": "优速通(U_Speed)",
+        "keyword1": "优速通(U_Speed)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "在不同设备上选择合适的客户端，导入订阅即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐并配置订阅，即可在常用设备上开始使用优速通。",
+          "AI_CLOSING_TITLE": "开始使用优速通",
+          "AI_DESCRIPTION": "，优速通提供基础版、旗舰版、团队版三档套餐，流量从每月 100GB 到 1000GB 不等，支持 3 至 20 台设备同时在线。旗舰版包含 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版提供 VIP 专属高带宽节点和企业定制路由。按年付可节省费用，基础版年付 150 元、旗舰版年付 350 元、团队版年付 850 元。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备数量到订阅周期，优速通提供清晰的配置参考。",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版 300GB、5 台设备；团队版 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版支持 IPLC 专线游戏加速优化和全节点原生流媒体解锁，适合对线路质量要求较高的用户。",
+          "AI_FEATURE_TEXT_3": "三档套餐均提供按年付选项，基础版 150 元/年、旗舰版 350 元/年、团队版 850 元/年，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "套餐匹配",
+          "AI_FEATURE_TITLE_2": "线路与解锁",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "从选择服务到完成配置，只需三步即可开始使用优速通。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "优速通(U_Speed)提供多档海外网络加速套餐，覆盖基础浏览到团队协作场景。用户可根据设备数量和流量需求选择基础版、旗舰版或团队版，并按客户端文档完成订阅配置。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备需求",
+          "AI_HIGHLIGHT_1": "三档套餐，按需选择",
+          "AI_HIGHLIGHT_2": "支持多台设备同时在线",
+          "AI_HIGHLIGHT_3": "按年付节省长期费用",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版平衡流量与线路质量，团队版满足多设备高带宽需求，可按年付节省开支。",
+          "AI_PLANS_TITLE": "对比套餐",
+          "AI_STEP_TEXT_1": "根据日常设备数量与每月流量需求，在基础版、旗舰版和团队版之间选择合适套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量、节点类型和流媒体解锁范围，确认是否满足使用场景。",
+          "AI_STEP_TEXT_3": "参考对应客户端的订阅配置文档，导入订阅信息并在设备上完成设置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "优速通套餐一览",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版为 5 台，团队版为 20 台。设备和流量需求差别大时，建议直接选对应设备上限的档位。",
+          "AI_FAQ_ANSWER_2": "三个套餐都提供月付和年付两种方式。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，年付折算下来每月价格更低。",
+          "AI_FAQ_ANSWER_3": "基础版提供普通线路节点池，旗舰版包含 IPLC 专线并针对游戏加速优化，团队版使用 VIP 专属高带宽节点，可按主要用途选择。",
+          "AI_FAQ_ANSWER_4": "先确认常用设备数量和每月大概流量，再对照套餐的流量上限与设备上限。如果平时只刷网页和视频，基础版就够用。",
+          "AI_FAQ_ANSWER_5": "不同设备的订阅导入方式不一样，按对应客户端文档操作即可。旗舰版还提供 7x24 优先工单支持，遇到配置问题可以提交工单。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "每个套餐分别支持几台设备？",
+          "AI_FAQ_QUESTION_2": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_3": "旗舰版和基础版的节点有什么不同？",
+          "AI_FAQ_QUESTION_4": "怎么判断自己该选哪个套餐？",
+          "AI_FAQ_QUESTION_5": "配置订阅遇到问题怎么办？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "x2wu5x.cn",
+    "host": "x2wu5x.cn"
+  },
+  "file_hashes": {
+    "index.html": "1b04361a33f9c39ee2747258e77b8b45d60b6d4dc78898bc61eef2d5809ef6bb",
+    "sitemap.xml": "b988cb5716a1fc431505d98122225eca353ca90fb7245ddc7fb75f78c1f0f418",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "659cc2c3c8acf80ea429c71b50f38ac5876f4688eaebcf051dd3af6d45017307",
+    "robots.txt": "731f61199cd9ab7dfe546dc4e96dceb9f525ae35c1100ed412566b2d1ca106f0",
+    "d8691622a01db4b696de137a8a869910.txt": "e929f16f688e2257e3720d13e110f1faf191ec30494132a5280e20e066e9077e"
+  },
+  "revision": "85ce49e2bd1cd7d356f8ed06b7fa27014959da7ea2aee3f06ccd00fe12605418"
+}
